@@ -27,13 +27,7 @@
       "preco": 89.9,
       "foto": "mouse.jpg",
       "id": 4
-    },
-    {
-      "produto": "",
-      "descricao": "",
-      "preco": 0,
-      "foto": "",
-      "id": 5
+    
     }
   ]
 }
