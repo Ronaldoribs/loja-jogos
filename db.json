@@ -1,0 +1,39 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "produto": "Controle sem fio",
+      "descricao": "Controle para videogame",
+      "preco": 199.9,
+      "foto": "controle.jpg"
+    },
+    {
+      "id": 2,
+      "produto": "Headset Gamer",
+      "descricao": "Fone com microfone",
+      "preco": 149.9,
+      "foto": "headset.jpg"
+    },
+    {
+      "id": 3,
+      "produto": "Teclado Gamer",
+      "descricao": "Teclado para jogos",
+      "preco": 229.9,
+      "foto": "teclado.jpg"
+    },
+    {
+      "produto": "Mouse Gamer",
+      "descricao": "Mouse com 6 botões",
+      "preco": 89.9,
+      "foto": "mouse.jpg",
+      "id": 4
+    },
+    {
+      "produto": "",
+      "descricao": "",
+      "preco": 0,
+      "foto": "",
+      "id": 5
+    }
+  ]
+}

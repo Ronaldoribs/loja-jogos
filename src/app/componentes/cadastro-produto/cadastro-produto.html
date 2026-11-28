@@ -1,0 +1,22 @@
+<p>cadastro-produto works!</p>
+<div class="container mt-4">
+  <h2>Cadastrar Produto</h2>
+  <form (ngSubmit)="salvar()">
+    <div class="mb-3">
+      <label class="form-label">Produto</label>
+      <input class="form-control" name="produto" [(ngModel)]="produto.produto" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Descrição</label>
+      <input class="form-control" name="descricao" [(ngModel)]="produto.descricao" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Preço</label>
+      <input type="number" class="form-control" name="preco" [(ngModel)]="produto.preco" required>
+    </div>
+    <div class="mb-3">
+      <label class="form-label">Foto (nome do arquivo)</label>
+      <input class="form-control" name="foto" [(ngModel)]="produto.foto">
+    </div>
+<button type="submit" class="btn btn-primary" [disabled]="!produto.produto || !produto.descricao || produto.preco <= 0">Salvar</button>  </form>
+</div>

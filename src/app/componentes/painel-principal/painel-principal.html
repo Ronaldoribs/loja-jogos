@@ -1,0 +1,25 @@
+<div class="container mt-4">
+  <h2>Produtos</h2>
+  <table class="table table-striped">
+    <thead>
+      <tr>
+        <th>Foto</th>
+        <th>ID</th>
+        <th>Produto</th>
+        <th>Descrição</th>
+        <th>Preço</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (p of produtos(); track p.id) {
+        <tr>
+          <td><img [src]="'imagens/' + p.foto" width="60" [alt]="p.produto"></td>
+          <td>{{ p.id }}</td>
+          <td>{{ p.produto }}</td>
+          <td>{{ p.descricao }}</td>
+          <td>{{ p.preco | currency:'BRL' }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
